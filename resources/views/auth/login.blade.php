@@ -71,14 +71,15 @@
                 </div>
             @endif
 
-            <form action="{{ route('login.post') }}" method="POST" class="space-y-5">
+            <form action="{{ route('login.post') }}" method="POST" class="space-y-5"
+                onsubmit="const btn = this.querySelector('button[type=submit]'); if (btn.disabled) return false; btn.disabled = true; btn.textContent = 'Memproses...';">
                 @csrf
 
                 <!-- Input Email -->
                 <div>
                     <label for="email" class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-2">Email Sekolah</label>
                     <input type="email" name="email" id="email" value="{{ old('email') }}" required autofocus
-                        placeholder="contoh: siswa@sekolah.sch.id"
+                        placeholder="contoh: siswa.peminjam@asetkita.sch.id"
                         class="w-full px-4 py-3 text-sm rounded-xl border border-slate-200 focus:outline-none focus:border-gold-400 focus:ring-2 focus:ring-gold-100 transition duration-200">
                 </div>
 

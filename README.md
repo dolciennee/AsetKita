@@ -34,7 +34,7 @@
 
 1. **Clone repository**
    ```bash
-   git clone https://github.com/kharakaury-creator/AsetKita.git
+   git clone https://github.com/dolciennee/AsetKita.git
    cd AsetKita
    ```
 

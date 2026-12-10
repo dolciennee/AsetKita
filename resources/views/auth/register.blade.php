@@ -31,7 +31,8 @@
                 </div>
             @endif
 
-            <form action="{{ route('register.post') }}" method="POST" class="space-y-4">
+            <form action="{{ route('register.post') }}" method="POST" class="space-y-4"
+                onsubmit="const btn = this.querySelector('button[type=submit]'); if (btn.disabled) return false; btn.disabled = true; btn.textContent = 'Memproses...';">
                 @csrf
 
                 <!-- Nama Lengkap -->
